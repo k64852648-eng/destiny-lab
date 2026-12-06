@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #05070E;
+    background-image: 
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(207, 168, 73, 0.13) 0%, transparent 60%),
+      radial-gradient(circle at 12% 30%, rgba(56, 72, 148, 0.10) 0%, transparent 45%),
+      radial-gradient(circle at 88% 75%, rgba(124, 93, 24, 0.08) 0%, transparent 50%);
+    min-height: 100vh;
+  }
+}
+
+/* 하이엔드 주얼리/아틀리에 글래스 패널 */
+.luxury-panel {
+  background: linear-gradient(160deg, rgba(16, 22, 43, 0.84) 0%, rgba(8, 11, 22, 0.94) 100%);
+  border: 1px solid rgba(207, 168, 73, 0.24);
+  box-shadow: 
+    0 24px 60px -15px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 0 rgba(253, 247, 226, 0.09),
+    inset 0 0 24px rgba(207, 168, 73, 0.03);
+  backdrop-filter: blur(20px);
+}
+
+/* 더블 헤어라인 프레임 장식 */
+.ornate-frame {
+  position: relative;
+}
+.ornate-frame::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(207, 168, 73, 0.14);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.luxury-card-hover {
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.luxury-card-hover:hover {
+  border-color: rgba(229, 198, 117, 0.65);
+  box-shadow: 
+    0 24px 54px -12px rgba(207, 168, 73, 0.18),
+    inset 0 1px 0 0 rgba(253, 247, 226, 0.18);
+  transform: translateY(-4px);
+}
+
+.champagne-gold-text {
+  background: linear-gradient(135deg, #FDF7E2 0%, #E5C675 45%, #B88E32 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(207, 168, 73, 0.45) 50%, transparent 100%);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
