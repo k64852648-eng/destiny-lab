@@ -462,111 +462,165 @@ const TAROT_ARCHETYPES = {
   '0 The Fool': {
     meaning: '틀에 얽매이지 않고 새로운 출발선 위에 서는 순수한 시작과 모험의 상징',
     nuance: '정해진 답보다 직접 겪어 보며 감각을 익히는 가벼운 발걸음',
+    summaryTag: '틀을 벗어난 새로운 시작',
   },
   'I The Magician': {
     meaning: '가진 자원과 의지를 한데 모아 현실로 구현해 내는 주도성과 실행력',
     nuance: '머릿속 구상을 실제 말과 행동으로 꺼내 놓는 능동적인 힘',
+    summaryTag: '주도적인 실행과 구현',
   },
   'II The High Priestess': {
     meaning: '겉으로 드러난 소음보다 내면의 직관과 조용한 관찰이 길을 여는 상징',
     nuance: '성급한 판단을 멈추고 속마음과 숨은 맥락을 읽어 내는 고요함',
+    summaryTag: '차분한 관조와 직관',
   },
   'III The Empress': {
     meaning: '돌봄, 풍요, 감각적인 안정감 속에서 싹을 틔우는 따뜻한 성장의 상징',
     nuance: '조급히 재촉하기보다 마음이 머물고 자랄 수 있는 토양을 만드는 힘',
+    summaryTag: '자연스러운 성장과 풍요',
   },
   'IV The Emperor': {
     meaning: '원칙, 책임감, 구조와 질서를 세워 흔들리지 않는 기반을 만드는 상징',
     nuance: '분명한 기준선과 현실적인 계획으로 상황을 단단히 붙잡는 힘',
+    summaryTag: '원칙과 구조의 확립',
   },
   'V The Hierophant': {
     meaning: '전통적 가치, 배움, 조언, 신뢰할 수 있는 기준과 맥락을 따르는 상징',
     nuance: '검증된 방식이나 믿을 만한 조언 속에서 방향의 힌트를 찾는 태도',
+    summaryTag: '신뢰와 검증된 기준',
   },
   'VI The Lovers': {
     meaning: '진심 어린 끌림, 관계의 조화, 마음이 향하는 쪽을 고르는 선택의 상징',
     nuance: '타인의 시선보다 내 마음이 진정으로 원하는 가치와 연결을 확인하는 순간',
+    summaryTag: '가치관에 따른 진심 어린 선택',
   },
   'VII The Chariot': {
     meaning: '목표를 향해 나아가는 추진력과 상반된 감정을 다잡아 몰고 가는 의지',
     nuance: '흔들리는 마음을 추스르고 한 방향으로 속도를 내는 집중력',
+    summaryTag: '집중력을 동반한 돌파',
   },
   'VIII Strength': {
     meaning: '거친 힘이나 억누름이 아니라 다정함과 인내로 마음을 다스리는 내면의 강인함',
     nuance: '감정과 상황을 억지로 찍어 누르기보다 부드럽게 감싸 안는 단단함',
+    summaryTag: '부드러운 인내와 내면의 중심',
   },
   'IX The Hermit': {
     meaning: '혼자만의 시간 속에서 본질과 해답을 조용히 찾아가는 성찰의 상징',
     nuance: '분주한 자리에서 한 발 물러나 나만의 속도와 기준을 점검하는 시간',
+    summaryTag: '깊은 성찰과 내면 탐색',
   },
   'X Wheel of Fortune': {
     meaning: '국면이 바뀌고 흐름의 국면 전환이 찾아오는 순환과 타이밍의 상징',
     nuance: '내 힘만으로 통제하기 어려운 변화의 물결 속에서 흐름을 타는 감각',
+    summaryTag: '국면의 전환과 타이밍',
   },
   'XI Justice': {
     meaning: '원인과 결과, 균형과 책임, 냉정한 사실 확인과 공정한 판단의 상징',
     nuance: '감정에 치우치지 않고 주고받은 무게와 현실의 조건을 정확히 비추는 시선',
+    summaryTag: '객관적 균형과 명료한 판단',
   },
   'XII The Hanged Man': {
     meaning: '익숙한 방식에서 한 걸음 멈춰 서서 세상을 거꾸로·새롭게 바라보는 전환의 상징',
     nuance: '당장 앞으로 밀어붙이기보다 멈춤과 관점 전환 속에서 다른 해법을 발견하는 국면',
+    summaryTag: '관점의 전환과 의도된 멈춤',
   },
   'XIII Death': {
     meaning: '끝맺음과 정리 끝에 새로운 국면이 열리는 근본적인 변화와 전환의 상징',
     nuance: '예전 방식이나 끝난 흐름을 깔끔히 떠나보내고 다음 단계로 넘어가는 문턱',
+    summaryTag: '낡은 흐름의 정리와 재편',
   },
   'XIV Temperance': {
     meaning: '서로 다른 요소들을 알맞게 섞어 조화와 균형을 맞추는 조율의 상징',
     nuance: '극단으로 치우치지 않고 호흡과 온도를 맞춰 가며 안정감을 찾는 과정',
+    summaryTag: '조율과 완만한 균형',
   },
   'XV The Devil': {
     meaning: '집착, 욕망, 얽매임, 혹은 스스로를 가두고 있는 패턴을 비추는 상징',
     nuance: '놓지 못하고 붙잡고 있는 집착이나 습관의 실체를 직면하게 만드는 흐름',
+    summaryTag: '집착의 자각과 해방의 실마리',
   },
   'XVI The Tower': {
     meaning: '예상치 못한 흔들림이나 기존 틀의 균열을 통해 진짜 본질이 드러나는 상징',
     nuance: '억지로 붙잡고 있던 허상이나 낡은 구조가 흔들리며 재정비가 시작되는 국면',
+    summaryTag: '기존 틀의 해체와 각성',
   },
   'XVII The Star': {
     meaning: '어두운 밤하늘에서 길을 밝혀 주는 희망, 영감, 맑은 회복과 방향 감각의 상징',
     nuance: '지친 마음을 다독이며 멀리서도 꺼지지 않는 희망과 진심의 불빛을 비추는 기운',
+    summaryTag: '고요한 희망과 방향의 회복',
   },
   'XVIII The Moon': {
     meaning: '불확실성, 그림자, 상상과 불안이 뒤섞인 흐릿한 밤길의 상징',
     nuance: '확실하지 않은 추측이나 감정의 파도가 커질 수 있어 차분히 윤곽을 기다리는 시기',
+    summaryTag: '모호함 속 내면의 신호 탐색',
   },
   'XIX The Sun': {
     meaning: '구름이 걷히고 환하게 드러나는 명료함, 활기, 성취와 온기의 상징',
     nuance: '숨겨져 있던 것들이 선명해지고 마음이 밝고 따뜻하게 살아나는 흐름',
+    summaryTag: '명쾌한 확신과 밝은 전개',
   },
   'XX Judgement': {
     meaning: '지나온 시간을 되돌아보며 부름에 응답하고 새로운 기준으로 깨어나는 상징',
     nuance: '과거의 경험을 정리해 의미를 매기고 다음 단계로 넘어갈 준비를 마치는 순간',
+    summaryTag: '성찰을 통한 결단과 도약',
   },
   'XXI The World': {
     meaning: '하나의 큰 사이클이 완성되고 조화로운 매듭이 지어지는 완성과 통합의 상징',
     nuance: '흩어져 있던 조각들이 제자리를 찾으며 한 단계의 마무리를 실감하는 흐름',
+    summaryTag: '하나의 완성 및 새로운 확장',
+  },
+};
+
+const CATEGORY_LENSES = {
+  '연애 · 인연': {
+    focus: '두 사람 사이의 감정 온도와 관계의 거리감',
+    cardHook: '상대의 진심과 관계의 호흡을 살필 때,',
+    summaryContext: '마음의 거리와 관계의 흐름 속에서',
+    adviceSuffix: '상대의 반응을 추측하기보다 내가 어떤 온도로 마음을 건네고 싶은지 먼저 차분히 정해 보세요.',
+  },
+  '진로 · 학업': {
+    focus: '방향 설정, 준비의 밀도, 그리고 현실적인 선택',
+    cardHook: '앞으로의 방향과 실행 기준을 세울 때,',
+    summaryContext: '성장과 진로의 방향을 가늠하는 과정에서',
+    adviceSuffix: '멀리 있는 완성형을 한 번에 잡으려 하기보다 오늘 당장 실행할 수 있는 가장 작은 기준부터 세워 보세요.',
+  },
+  '금전 · 현실': {
+    focus: '자원의 균형, 현실적 판단, 그리고 안정적인 관리',
+    cardHook: '현실적인 조건과 자원의 흐름을 점검할 때,',
+    summaryContext: '현실적인 기반과 안정감을 다지는 흐름에서',
+    adviceSuffix: '감정적인 지출이나 성급한 판단을 잠시 멈추고 숫자와 우선순위를 차분히 정리해 두는 편이 유리합니다.',
+  },
+  '마음 · 인간관계': {
+    focus: '내면의 감정 정리, 경계 설정, 그리고 마음의 회복',
+    cardHook: '내 마음의 균형과 주변과의 경계를 돌아볼 때,',
+    summaryContext: '감정의 결을 다독이고 관계의 균형을 찾는 과정에서',
+    adviceSuffix: '타인의 기대에 맞추느라 소모된 에너지를 회수하고 내 마음이 편안해지는 거리부터 지켜 주세요.',
+  },
+  default: {
+    focus: '현재 상황의 핵심 흐름과 나의 태도',
+    cardHook: '지금 놓인 상황의 결을 읽어볼 때,',
+    summaryContext: '현재 마주한 흐름 속에서',
+    adviceSuffix: '조급히 결론을 내리기보다 지금 내 손에 쥔 선택지 중 가장 마음이 놓이는 한 걸음부터 내디뎌 보세요.',
   },
 };
 
 function generateTarotReading(category, question, cards = []) {
   const safeCards = Array.isArray(cards) ? cards : [];
   const cardNames = safeCards.map((c) => c.name).join(' · ');
-  const userTopic =
-    question && String(question).trim() ? `'${String(question).trim()}'` : `'${category}' 흐름`;
+  const trimmedQuestion = question && String(question).trim();
+  const userTopic = trimmedQuestion ? `'${trimmedQuestion}'` : `'${category}' 흐름`;
+  const lens = CATEGORY_LENSES[category] || CATEGORY_LENSES.default;
 
   const seed = hashString(`${category}|${question}|${cardNames}|${Date.now() % 97}`);
 
-  const summaryLeads = [
-    `${userTopic}을 두고 마주한 세 장의 카드는 지금 상황이 어떤 국면으로 이어지고 있는지 입체적으로 보여줘요.`,
-    `${userTopic}에 대해 뽑힌 ${cardNames}는 지나온 자리에서부터 지금의 중심, 앞으로의 움직임까지 한 줄기로 이어 줍니다.`,
-    `${cardNames}가 함께 놓인 이번 리딩은 ${userTopic}에서 무엇이 핵심 동력이고 어디서 시선을 바꿔야 할지 비춰 줘요.`,
-  ];
-
-  const summaryMiddles = safeCards.map((c) => {
-    const arch = TAROT_ARCHETYPES[c.name];
-    if (!arch) return `${c.position}의 ${c.name}이 흐름에 색을 더하고 있어요.`;
-    return `${c.position}의 ${c.name}은 ${arch.nuance}을 띠고 있어요.`;
+  const enriched = safeCards.map((c, idx) => {
+    const cSeed = seed + idx * 17 + hashString(c.name || '');
+    const arch = TAROT_ARCHETYPES[c.name] || {
+      meaning: c.keywords || '핵심 상징과 흐름',
+      nuance: c.keywords || '상황을 바라보는 새로운 시각',
+      summaryTag: c.name || '현재 흐름',
+    };
+    return { ...c, arch, cSeed };
   });
 
   const positionContexts = {
@@ -584,40 +638,53 @@ function generateTarotReading(category, question, cards = []) {
     ],
   };
 
-  const cardReadings = safeCards.map((c, idx) => {
-    const cSeed = seed + idx * 17 + hashString(c.name || '');
-    const arch = TAROT_ARCHETYPES[c.name] || {
-      meaning: c.keywords || '핵심 상징과 흐름',
-      nuance: c.keywords || '상황을 바라보는 새로운 시각',
-    };
-
-    const posLines = positionContexts[c.position] || positionContexts['현재의 중심'];
-    const posIntro = pickOne(posLines, cSeed);
+  const cardReadings = enriched.map((item) => {
+    const posLines = positionContexts[item.position] || positionContexts['현재의 중심'];
+    const posIntro = pickOne(posLines, item.cSeed);
 
     const cardExplainVariants = [
-      `${c.name} 카드는 ${arch.meaning}을 뜻해요. ${arch.nuance}이 맞물리면서 이 자리에 담긴 의미를 더 선명하게 드러냅니다.`,
-      `이 자리에 놓인 ${c.name}은 ${arch.meaning}을 담고 있어요. 지금은 ${arch.nuance} 쪽에 눈을 두고 상황을 읽어 보는 것이 자연스러워요.`,
-      `${c.name}이 상징하는 바는 ${arch.meaning}에 가까워요. ${arch.nuance}을 떠올리며 지금의 상황과 연결해 보면 실마리가 잡힙니다.`,
+      `${lens.cardHook} ${item.name} 카드는 ${item.arch.meaning}을 뜻해요. ${item.arch.nuance}이 맞물리면서 이 자리에 담긴 의미를 더 선명하게 드러냅니다.`,
+      `${lens.cardHook} 이 자리에 놓인 ${item.name}은 ${item.arch.meaning}을 담고 있어요. 지금은 ${item.arch.nuance} 쪽에 눈을 두고 상황을 읽어 보는 것이 자연스러워요.`,
+      `${lens.cardHook} ${item.name}이 상징하는 바는 ${item.arch.meaning}에 가까워요. ${item.arch.nuance}을 떠올리며 지금의 상황과 연결해 보면 실마리가 잡힙니다.`,
     ];
 
     return {
-      position: c.position,
-      cardName: c.name,
-      interpretation: `${posIntro} ${pickOne(cardExplainVariants, cSeed >> 3)}`,
+      position: item.position,
+      cardName: item.name,
+      interpretation: `${posIntro} ${pickOne(cardExplainVariants, item.cSeed >> 3)}`,
     };
   });
 
-  const adviceCandidates = [
-    '세 장의 카드가 가리키는 자리별 의미를 한 번에 다 해결하려 하기보다, 지금 가장 마음이 걸리는 한 가지부터 차분히 풀어 가 보세요.',
-    '상대의 반응이나 외부 조건을 단정 짓기보다, 지금 내가 어떤 태도로 서 있는지 점검할 때 흐름이 한결 편안해집니다.',
-    '이미 지나온 일은 오늘을 비추는 단서로만 삼고, 지금 내 손으로 선택할 수 있는 작은 행동에 집중해 보세요.',
-    '서둘러 결론을 내리기보다 각 카드가 비추는 상황의 결을 있는 그대로 받아들이며 나만의 호흡을 지켜 보세요.',
+  const [first, second, third] = enriched;
+  const tagFlow = enriched.length > 0
+    ? enriched.map((item) => `‘${item.arch.summaryTag}’`).join(' → ')
+    : `'${category}' 흐름`;
+
+  const summaryLeads = [
+    `${userTopic}을 두고 마주한 세 장의 카드는 ${lens.summaryContext} 지금 상황이 어떤 국면으로 이어지고 있는지 입체적으로 보여줘요.`,
+    `${lens.summaryContext} ${userTopic}에 대해 뽑힌 ${cardNames || '카드들'}은 지나온 자리에서부터 지금의 중심, 앞으로의 움직임까지 한 줄기로 이어 줍니다.`,
+    `${userTopic}을 중심으로 ${lens.summaryContext} 세 장의 카드는 ${tagFlow}로 이어지는 궤적을 그리며 ${lens.focus}을 비춰 줘요.`,
   ];
 
+  const summaryFocusLine = second
+    ? `특히 ${lens.focus}을 기준으로 '${second.name}' 카드가 전하는 중심축을 살필 때 다음 흐름이 한결 선명해집니다.`
+    : `특히 ${lens.focus}을 차분히 짚어 볼 때 다음 흐름이 한결 선명해집니다.`;
+
+  const adviceCandidates = [
+    `세 장의 카드가 가리키는 자리별 의미를 한 번에 다 해결하려 하기보다, 지금 가장 마음이 걸리는 한 가지부터 차분히 풀어 가 보세요. ${lens.adviceSuffix}`,
+    `상대의 반응이나 외부 조건을 단정 짓기보다, 지금 내가 어떤 태도로 서 있는지 점검할 때 흐름이 한결 편안해집니다. ${lens.adviceSuffix}`,
+    `이미 지나온 일은 오늘을 비추는 단서로만 삼고, 지금 내 손으로 선택할 수 있는 작은 행동에 집중해 보세요. ${lens.adviceSuffix}`,
+    `서둘러 결론을 내리기보다 각 카드가 비추는 상황의 결을 있는 그대로 받아들이며 나만의 호흡을 지켜 보세요. ${lens.adviceSuffix}`,
+  ];
+
+  const focusAdviceLead = second && third
+    ? `지금은 '${second.name}' 카드가 가리키는 중심을 단단히 잡으면서 '${third.name}'의 흐름을 맞이할 준비를 할 때입니다. `
+    : '';
+
   return {
-    summary: `${pickOne(summaryLeads, seed)} ${summaryMiddles.join(' ')}`,
+    summary: `${pickOne(summaryLeads, seed)} ${summaryFocusLine}`,
     cardReadings,
-    advice: pickOne(adviceCandidates, seed + 29),
+    advice: `${focusAdviceLead}${pickOne(adviceCandidates, seed + 29)}`,
   };
 }
 
@@ -692,12 +759,13 @@ app.post('/api/tarot/reading', async (req, res) => {
   try {
     const { category = '오늘의 흐름', question = '', cards = [] } = req.body;
     const fallbackReading = generateTarotReading(category, question, cards);
+    const lens = CATEGORY_LENSES[category] || CATEGORY_LENSES.default;
 
     const aiData = await generateWithGeminiIfAvailable(
       `당신은 섬세하고 현실적인 타로 리더입니다.
 '정방향은 ~이고 역방향은 ~다'처럼 정방향/역방향 설명을 앞세우거나 기계적으로 나열하지 마세요.
 대신 각 카드가 놓인 자리(과거의 실마리, 현재의 중심, 다가올 흐름)가 뜻하는 의미와, 그 자리에 뽑힌 카드(예: The Star, The Hanged Man 등)가 어떤 상징·심리·상황으로 작용하는지를 자연스럽고 입체적인 한국어로 설명해 주세요.
-매번 비슷한 문장 패턴을 반복하지 말고, 사용자의 질문과 카드 조합에 맞춰 문장을 다르게 구성하세요.
+선택된 상담 분야(${category})의 핵심 관점(${lens.focus})을 자연스럽게 녹여 내고, summary와 cardReadings의 문장이 똑같이 중복되지 않게 구성하세요.
 반드시 JSON 객체만 출력하세요. 키는 summary, cardReadings(배열: { position, cardName, interpretation }), advice 입니다.
 
 상담 분야: ${category}
